@@ -26,58 +26,131 @@
         </ul>
     </div>
 </header>
-
 <main>
     <section class="hero">
-        <div class="terminal">
+    <div class="terminal">
+      <div class="terminal__header">
+        <div class="terminal__buttons">
+            <span class="btn red"></span>
+            <span class="btn yellow"></span>
+            <span class="btn green"></span>
+        </div>
 
-            <div class="terminal__header">
-                <div class="terminal__buttons">
-                    <span class="btn red"></span>
-                    <span class="btn yellow"></span>
-                    <span class="btn green"></span>
+        <div class="terminal__title">
+            quentu@portfolio:~/projects
+
+            <nav class="terminal__nav">
+                <a href="./index">home</a>
+                <a href="./contact">contact</a>
+                <a href="./projects" class="active">projects</a>
+                <a href="assets/resume.pdf">resume</a>
+            </nav>
+        </div>
+      </div>
+
+      <div class="terminal__body">
+        <div class="terminal__left">
+            <p>
+                <span class="accent">quentu@portfolio</span>:~$ cd projects
+            </p>
+
+            <p>
+                <span class="accent">quentu@portfolio</span>:~/projects$ cat projects.txt
+            </p>
+
+            <br>
+
+            <!-- PYDASH -->
+            <div class="project-entry">
+                <div class="project-description">
+                    <p>
+                        [1]
+                        <a href="https://github.com/quentu/PyDash">
+                            PyDash
+                        </a>
+                        <br>
+                        → Python CLI monitoring dashboard for <br>
+                        Linux infrastructure, using remote <br>
+                        FastAPI agents to collect live system <br>
+                        metrics,service status, and host health data. <br>
+                        <br> 
+                        See more at: <a href="https://github.com/quentu/PyDash">https://github.com/quentu/PyDash</a>
+                    </p>
                 </div>
-                <div class="terminal__title">
-                    quentu@portfolio:~/projects
-                    <nav class="terminal__nav">
-                        <a href="./index">home</a>
-                        <a href="./contact">contact</a>
-                        <a href="./projects" class="active">projects</a>
-                        <a href="assets/resume.pdf">resume</a>
-                    </nav>
+
+                <div class="project-image" style="--image-width: 700px;">
+                    <img
+                        src="assets/pydash.png"
+                        alt="PyDash CLI dashboard in action"
+                    >
                 </div>
             </div>
 
-            <div class="terminal__body">
-                <div class="terminal__left">
-
-                    <p><span class="accent">quentu@portfolio</span>:~$ cd projects</p>
-                    <p><span class="accent">quentu@portfolio</span>:~/projects$ cat projects.txt</p>
-
-                    <br>
+            <!-- UST-NET -->
+            <div class="project-entry">
+                <div class="project-description">
                     <p>
-                        [1] <a href="./projects/project1">PyDash</a><br>
-                        → Linux CLI server monitoring + system stats panel built with python
+                        [2]
+                        <a href="https://github.com/quentu/ust-net-homelab">
+                            UST-NET
+                        </a>
+                        <br>
+                        → Self-hosted homelab environment for <br>
+                        Proxmox virtualization, Docker services, <br> 
+                        AI workloads, and NAS. <br>
+                        <br>
+                        See more at: <a href="https://github.com/quentu/ust-net-homelab">https://github.com/quentu/ust-net-homelab</a>
                     </p>
+                </div>
 
-                    <p>
-                        [2] <a href="./projects/project2">UST-NET</a><br>
-                        → Home server
-                    </p>
-
-                    <p>
-                        [3] <a href="./projects/project3">Helios Embedded System</a><br>
-                        → Portable rugged Linux workstation built on Raspberry Pi 3B running Arch Linux ARM
-                    </p>
-
-                    <br>
-
-                    <p><span class="accent">quentu@portfolio</span>:~/projects$<span class="blink-smooth"> _</span> </p>
-
+                <div class="project-image" style="--image-width: 400px;">
+                    <img
+                        src="assets/ust-net.png"
+                        alt="UST-NET full size rack"
+                    >
                 </div>
             </div>
+
+
+            <!-- UST-OVERSEER -->
+            <div class="project-entry">
+                <div class="project-description">
+                    <p>
+                        [3]
+                        <a href="https://github.com/quentu/ust-net-homelab/blob/main/docs/hosts/ust-overseer.md">
+                            UST-OVERSEER
+                        </a>
+                        <br>
+                        → Portable rugged Linux workstation <br>
+                        designed for infrastructure monitoring, <br>
+                        administration, and remote management <br>
+                        of UST-NET. <br>
+                        <br>
+                        See more at: <a href="https://github.com/quentu/ust-net-homelab/blob/main/docs/hosts/ust-overseer.md">https://github.com/quentu/ust-net-homelab/blob/main/docs/hosts/ust-overseer.md</a>
+                    </p>
+                </div>
+
+                <div class="project-image" style="--image-width: 400px;">
+                    <img
+                        src="assets/ust-overseer.png"
+                        alt="UST-OVERSEER portable Linux workstation"
+                    >
+                </div>
+            </div>
+
+
+            <br>
+
+            <p>
+                <span class="accent">quentu@portfolio</span>:~/projects$<span class="blink-smooth"> _</span>
+            </p>
 
         </div>
+
+      </div>
+
+    </div>
+
     </section>
 </main>
 
