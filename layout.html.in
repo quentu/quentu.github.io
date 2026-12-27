@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$url">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$url">
+  <meta property="og:type" content="$og_type">
+  <meta property="og:image" content="${site}assets/quentin.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="${root}assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Quentin Ustoy · Blog" href="${root}feed.xml">
+  <script src="${root}theme.js"></script>
+  <link rel="stylesheet" href="${root}style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="${root}index.html">quentu<span>.</span></a>
+    <nav aria-label="Main">$nav</nav>
+    <div class="tools">
+      <button type="button" id="theme" hidden aria-label="Switch to light mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g>
+          <path class="moon" d="M21 14A9.4 9.4 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/>
+        </svg>
+      </button>
+      <a class="resume" href="${root}assets/resume.pdf">Résumé $external</a>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap">
+$content
+</main>
+<footer class="wrap"><span>© <span data-copyright-year>2026</span> Quentin Ustoy</span>$socials</footer>
+</body>
+</html>
