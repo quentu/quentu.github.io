@@ -96,7 +96,7 @@ article h1 {font-size:clamp(40px,5vw,65px); margin:36px 0 18px}
 .prose p {color:var(--ink); margin:1em 0}
 .prose a {display:inline; color:var(--green); text-decoration:underline}
 .prose h2 {font-size:34px; margin-top:40px}
-.prose img {max-width:100%}
+main img {max-width:100%; height:auto}
 pre {overflow:auto; background:var(--code); padding:16px; border-radius:8px; font-size:15px}
 @media(max-width:950px){
   .actions {gap:18px}
@@ -106,12 +106,23 @@ pre {overflow:auto; background:var(--code); padding:16px; border-radius:8px; fon
   .hero .actions {flex-direction:column; align-items:start}
 }
 @media(max-width:760px){
-  .bar {height:auto; flex-wrap:wrap; padding:16px 0 20px; gap:18px}
+  .bar {height:auto; flex-wrap:wrap; padding:16px 0 12px; gap:10px}
   .brand {font-size:23px}
   .tools {gap:8px}
   .resume {padding-inline:10px}
   nav {order:3; width:100%; justify-content:space-between; gap:5px}
-  main {padding-block:40px 58px}
+  nav a {min-height:40px}
+  nav a[aria-current]::after, nav a:hover::after {bottom:1px}
+  main {padding-block:clamp(24px,7vw,40px) 58px; overflow-wrap:anywhere}
+  h1 {font-size:clamp(38px,10vw,54px)}
+  h2 {font-size:clamp(26px,7vw,32px)}
+  article h1 {font-size:clamp(32px,9vw,40px); margin-block:24px 14px}
+  .hero p,.lead {font-size:clamp(16px,4.6vw,18px)}
+  .lead {margin-block:16px 28px}
+  .prose {font-size:clamp(16px,4.5vw,18px); margin-top:24px}
+  .prose h2 {font-size:clamp(26px,7vw,34px); margin-top:28px}
+  .entry :is(h2,h3) {font-size:clamp(22px,6vw,26px)}
+  .social {flex-wrap:wrap}
   .hero,.cards {grid-template-columns:100%; gap:34px}
   .hero {padding-bottom:38px}
   .hero h1 {font-size:clamp(38px,11.8vw,68px); margin:12px 0}
