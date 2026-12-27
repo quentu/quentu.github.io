@@ -1,157 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>projects - quentu.</title>
-    <script src="https://kit.fontawesome.com/f982ccaf7f.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="assets/terminal-favicon.ico" type="image/x-icon">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Quentin Ustoy</title>
+  <meta name="description" content="Personal projects in software engineering, infrastructure, cybersecurity, and open-source intelligence.">
+  <link rel="canonical" href="https://quentu.dev/projects.html">
+  <meta property="og:title" content="Projects · Quentin Ustoy">
+  <meta property="og:description" content="Personal projects in software engineering, infrastructure, cybersecurity, and open-source intelligence.">
+  <meta property="og:url" content="https://quentu.dev/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://quentu.dev/assets/quentin.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Quentin Ustoy · Blog" href="feed.xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to content</a>
 <header>
-    <h1><a class="title_btn" href="./index"><span class="accent">quent</span>u.</a></h1>
-    <div class="hamburger-menu">
-        <input id="menu__toggle" type="checkbox" aria-label="Toggle navigation menu" />
-        <label class="menu__btn" for="menu__toggle">
-            <span></span>
-        </label>
-
-        <ul class="menu__box">
-            <li><a class="menu__item" href="./index">home</a></li>
-            <li><a class="menu__item" href="./contact">contact</a></li>
-            <li><a class="menu__item" href="./projects">projects</a></li>
-            <li><a class="menu__item" href="assets/resume.pdf">resume</a></li>
-        </ul>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">quentu<span>.</span></a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+    <div class="tools">
+      <button type="button" id="theme" hidden aria-label="Switch to light mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g>
+          <path class="moon" d="M21 14A9.4 9.4 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/>
+        </svg>
+      </button>
+      <a class="resume" href="assets/resume.pdf">Résumé <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </div>
+  </div>
 </header>
-<main>
-    <section class="hero">
-    <div class="terminal">
-      <div class="terminal__header">
-        <div class="terminal__buttons">
-            <span class="btn red"></span>
-            <span class="btn yellow"></span>
-            <span class="btn green"></span>
-        </div>
+<main id="main" class="wrap">
 
-        <div class="terminal__title">
-            quentu@portfolio:~/projects
-
-            <nav class="terminal__nav">
-                <a href="./index">home</a>
-                <a href="./contact">contact</a>
-                <a href="./projects" class="active">projects</a>
-                <a href="assets/resume.pdf">resume</a>
-            </nav>
-        </div>
-      </div>
-
-      <div class="terminal__body">
-        <div class="terminal__left">
-            <p>
-                <span class="accent">quentu@portfolio</span>:~$ cd projects
-            </p>
-
-            <p>
-                <span class="accent">quentu@portfolio</span>:~/projects$ cat projects.txt
-            </p>
-
-            <br>
-            <!-- UST-NET -->
-            <div class="project-entry">
-                <div class="project-description">
-                    <p>
-                        [2]
-                        <a href="https://github.com/quentu/ust-net-homelab">
-                            UST-NET
-                        </a>
-                        <br>
-                        → Self-hosted homelab environment for <br>
-                        Proxmox virtualization, Docker services, <br> 
-                        AI workloads, and NAS. <br>
-                        <br>
-                        See more at: <a href="https://github.com/quentu/ust-net-homelab">https://github.com/quentu/ust-net-homelab</a>
-                    </p>
-                </div>
-
-                <div class="project-image" style="--image-width: 400px;">
-                    <img
-                        src="assets/ust-net.png"
-                        alt="UST-NET full size rack"
-                    >
-                </div>
-            </div>
-
-
-            <!-- UST-OVERSEER -->
-            <div class="project-entry">
-                <div class="project-description">
-                    <p>
-                        [3]
-                        <a href="https://github.com/quentu/ust-net-homelab/blob/main/docs/hosts/ust-overseer.md">
-                            UST-OVERSEER
-                        </a>
-                        <br>
-                        → Portable rugged Linux workstation <br>
-                        designed for infrastructure monitoring, <br>
-                        administration, and remote management <br>
-                        of UST-NET. <br>
-                        <br>
-                        See more at: <a href="https://github.com/quentu/ust-net-homelab/blob/main/docs/hosts/ust-overseer.md">https://github.com/quentu/ust-net-homelab/blob/main/docs/hosts/ust-overseer.md</a>
-                    </p>
-                </div>
-
-                <div class="project-image" style="--image-width: 400px;">
-                    <img
-                        src="assets/ust-overseer.png"
-                        alt="UST-OVERSEER portable Linux workstation"
-                    >
-                </div>
-            </div>
-            
-            <!-- PYDASH -->
-            <div class="project-entry">
-                <div class="project-description">
-                    <p>
-                        [1]
-                        <a href="https://github.com/quentu/PyDash">
-                            PyDash
-                        </a>
-                        <br>
-                        → Python CLI monitoring dashboard for <br>
-                        Linux infrastructure, using remote <br>
-                        FastAPI agents to collect live system <br>
-                        metrics,service status, and host health data. <br>
-                        <br> 
-                        See more at: <a href="https://github.com/quentu/PyDash">https://github.com/quentu/PyDash</a>
-                    </p>
-                </div>
-
-                <div class="project-image" style="--image-width: 700px;">
-                    <img
-                        src="assets/pydash.png"
-                        alt="PyDash CLI dashboard in action"
-                    >
-                </div>
-            </div>
-
-
-            <br>
-
-            <p>
-                <span class="accent">quentu@portfolio</span>:~/projects$<span class="blink-smooth"> _</span>
-            </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    </section>
+<h1>Projects</h1><p class="lead">Personal projects in software engineering, infrastructure, cybersecurity, and open-source intelligence.</p>
+<div class="cards">
+        <a class="card" href="projects/ust-net.html">
+          <img src="assets/ust-net.webp" alt="" loading="lazy">
+          <h2>UST-NET <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2><p>Self-hosted infrastructure for virtualization, container orchestration, network storage, monitoring, and local AI workloads.</p><small>Proxmox · Kubernetes · Docker · ZFS</small>
+        </a>
+        <a class="card" href="projects/ust-overseer.html">
+          <img src="assets/ust-overseer.webp" alt="" loading="lazy">
+          <h2>UST-OVERSEER <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2><p>Custom-built, low-power Linux system providing centralized monitoring, internal DNS, reverse proxying, and secure remote access.</p><small>Linux · Prometheus · Grafana · Tailscale</small>
+        </a>
+        <a class="card" href="projects/pydash.html">
+          <img src="assets/pydash.png" alt="" loading="lazy">
+          <h2>PyDash <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></h2><p>A lightweight terminal-based monitoring dashboard for collecting and visualizing system metrics and service health across remote Linux hosts.</p><small>Python · FastAPI · Linux</small>
+        </a></div>
+<a class="button" href="https://github.com/quentu?tab=repositories">More on GitHub <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 </main>
-
+<footer class="wrap"><span>© <span data-copyright-year>2026</span> Quentin Ustoy</span><div class="social"><a href="https://github.com/quentu"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22v-4c-4 1-4-2-6-3m12 7v-4q0-2-1-2c6-1 9-6 5-11l-.3-3-4 1.5q-3-.8-6 0L5 2v3c-4 5-1 10 5 11q-1 0-1 2"/></svg> GitHub</a>
+<a href="https://www.linkedin.com/in/quentu/"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7h.1M11 17v-7m0 3c0-4 6-4 6 0v4"/></svg> LinkedIn</a></div></footer>
 </body>
 </html>
