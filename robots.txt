@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quentu.dev/sitemap.xml
